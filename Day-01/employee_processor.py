@@ -13,9 +13,13 @@ print("Employee ID:", employee_id)
 print("Name:", employee_name)
 print("Department:", employee_dept)
 print("Monthly Salary:", monthly_salary)
-if monthly_salary.isdecimal() and int(monthly_salary) > 0:
-    print("Annual Salary:", int(monthly_salary) * 12)
-else:
+try:
+    monthly_salary = float(monthly_salary)
+    if monthly_salary > 0:
+        print("Annual Salary:", monthly_salary * 12)
+    else:
+        print("Invalid Number")
+except ValueError:
     print("Invalid Number")
 
 
