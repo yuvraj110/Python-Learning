@@ -5,11 +5,11 @@ def calculate_annual_salary():
     try:
         monthly_salary = float(monthly_salary)
         if monthly_salary > 0:
-            print("Annual Salary:", monthly_salary * 12)
+            return  monthly_salary * 12
         else:
-            print("Invalid Number")
+            return "Invalid Number" 
     except ValueError:
-        print("Invalid Number")
+        return"Invalid Number"
 
 
 def get_employee_details():
@@ -26,7 +26,8 @@ def get_employee_details():
 def main():
     print("========= EMPLOYEE PROFILE =========")
     get_employee_details()
-    calculate_annual_salary()
+    annual_salary = calculate_annual_salary()
+    print("Annual Salary:", annual_salary)
     print("======================")
 
 if __name__ == "__main__":
