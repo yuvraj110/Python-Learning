@@ -1,7 +1,7 @@
 def calculate_annual_salary():
     print("Enter Monthly Salary")
     monthly_salary = input()
-    print("Monthly Salary:",monthly_salary)
+    print("Monthly Salary:", monthly_salary)
     try:
         monthly_salary = float(monthly_salary)
         if monthly_salary > 0:
@@ -30,7 +30,7 @@ def main():
     print("======================")
 
 if __name__ == "__main__":
-        main()
+    main()
 
     
     
