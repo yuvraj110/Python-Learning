@@ -1,21 +1,45 @@
 print("Enter Employee Id")
-employeeId = input()
+employee_Id = input()
 print("Enter Employee Name")
-employeeName = input()
+employee_Name = input()
 print("Enter Employee Department")
-employeeDept = input()
-print("Enter Montly Salary")
-salary = input()
+employee_Dept = input()
+print("Enter Monthly Salary")
+monthly_salary = input()
 
 print("========= EMPLOYEE PROFILE =========")
 
-print("Employee ID:", employeeId)
-print("Name:", employeeName)
-print("Department:", employeeDept)
-print("Montly Salary:", salary)
-print("Annual Salary:", float(salary)*12)
+print("Employee ID:", employee_Id)
+print("Name:", employee_Name)
+print("Department:", employee_Dept)
+print("Monthly Salary:", monthly_salary)
+if monthly_salary.isdecimal():
+    print("Annual Salary:", int(monthly_salary) * 12)
+else:
+    print("Invalid Number")
+
 
 
 print("======================")
+
+
+
+# Result
+
+# Enter Employee Id
+# EMP101
+# Enter Employee Name
+# Rahul
+# Enter Employee Department
+# Engineering
+# Enter Montly Salary
+# 42000
+# ========= EMPLOYEE PROFILE =========
+# Employee ID: EMP101
+# Name: Rahul
+# Department: Engineering
+# Montly Salary: 42000
+# Annual Salary: 504000.0
+# ======================
 
 
