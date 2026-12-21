@@ -1,3 +1,5 @@
+import random
+
 #Task 1
 employees = ["John Doe", "Jane Smith", "Alice Johnson", "Bob Brown", "Charlie Davis"]
 
@@ -26,3 +28,13 @@ print(employees)
 #Task 8
 
 print("Total number of employees:", len(employees))
+
+employees.sort()
+print(employees)
+
+employees.reverse()
+print(employees)
+
+random.shuffle(employees)
+print(employees)
+
